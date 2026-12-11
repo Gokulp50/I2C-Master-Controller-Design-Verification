@@ -1,0 +1,47 @@
+@'
+# ---- Vivado / Xilinx build artifacts ----
+vivado_proj/*.runs/
+vivado_proj/*.cache/
+vivado_proj/**/.Xil/
+vivado_proj/**/*.jou
+vivado_proj/**/*.log
+vivado_proj/**/*.str
+vivado_proj/**/*.vdi
+vivado_proj/**/*.dcp
+vivado_proj/**/*.wdb
+vivado_proj/**/*.pb
+vivado_proj/**/*.bit
+vivado_proj/**/*.ltx
+vivado_proj/**/*.hw
+vivado_proj/**/*.rpt
+vivado_proj/**/*.xpr.user
+
+# ---- Simulation build outputs ----
+sim/**/xsim.dir/
+sim/**/work/
+sim/**/*.vcd
+sim/**/*.fst
+sim/**/*.wlf
+sim/**/*.jou
+sim/**/*.pb
+sim/**/*.log
+sim/**/*.o
+sim/**/*.so
+sim/**/*.dll
+sim/**/*.exe
+sim/**/xsim.ini
+
+# ---- OS / editor ----
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# ---- Large binaries ----
+*.bit
+*.bin
+*.dcp
+'@ | Set-Content .gitignore -Encoding UTF8
+sim/**/*.wdb

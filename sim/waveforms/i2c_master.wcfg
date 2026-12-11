@@ -1,0 +1,397 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_i2c_master_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_i2c_master" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+   </zoom_setting>
+   <column_width_setting>
+   </column_width_setting>
+   <WVObjectSize size="93" />
+   <wvobject fp_name="/tb_i2c_master/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/rst" type="logic">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/psel" type="logic">
+      <obj_property name="ElementShortName">psel</obj_property>
+      <obj_property name="ObjectShortName">psel</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/penable" type="logic">
+      <obj_property name="ElementShortName">penable</obj_property>
+      <obj_property name="ObjectShortName">penable</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/pwrite" type="logic">
+      <obj_property name="ElementShortName">pwrite</obj_property>
+      <obj_property name="ObjectShortName">pwrite</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/paddr" type="array">
+      <obj_property name="ElementShortName">paddr[4:0]</obj_property>
+      <obj_property name="ObjectShortName">paddr[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/pwdata" type="array">
+      <obj_property name="ElementShortName">pwdata[31:0]</obj_property>
+      <obj_property name="ObjectShortName">pwdata[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/prdata" type="array">
+      <obj_property name="ElementShortName">prdata[31:0]</obj_property>
+      <obj_property name="ObjectShortName">prdata[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/pready" type="logic">
+      <obj_property name="ElementShortName">pready</obj_property>
+      <obj_property name="ObjectShortName">pready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/pslverr" type="logic">
+      <obj_property name="ElementShortName">pslverr</obj_property>
+      <obj_property name="ObjectShortName">pslverr</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/busy" type="logic">
+      <obj_property name="ElementShortName">busy</obj_property>
+      <obj_property name="ObjectShortName">busy</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/done" type="logic">
+      <obj_property name="ElementShortName">done</obj_property>
+      <obj_property name="ObjectShortName">done</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/error" type="logic">
+      <obj_property name="ElementShortName">error</obj_property>
+      <obj_property name="ObjectShortName">error</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/scl" type="logic">
+      <obj_property name="ElementShortName">scl</obj_property>
+      <obj_property name="ObjectShortName">scl</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/sda" type="logic">
+      <obj_property name="ElementShortName">sda</obj_property>
+      <obj_property name="ObjectShortName">sda</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/slv_enable" type="logic">
+      <obj_property name="ElementShortName">slv_enable</obj_property>
+      <obj_property name="ObjectShortName">slv_enable</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/slv_cfg_addr" type="array">
+      <obj_property name="ElementShortName">slv_cfg_addr[6:0]</obj_property>
+      <obj_property name="ObjectShortName">slv_cfg_addr[6:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/slv_nack_on_data" type="logic">
+      <obj_property name="ElementShortName">slv_nack_on_data</obj_property>
+      <obj_property name="ObjectShortName">slv_nack_on_data</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/slv_resp_delay" type="array">
+      <obj_property name="ElementShortName">slv_resp_delay[15:0]</obj_property>
+      <obj_property name="ObjectShortName">slv_resp_delay[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/slv_stretch_cycles" type="array">
+      <obj_property name="ElementShortName">slv_stretch_cycles[15:0]</obj_property>
+      <obj_property name="ObjectShortName">slv_stretch_cycles[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/state" type="array">
+      <obj_property name="ElementShortName">state[3:0]</obj_property>
+      <obj_property name="ObjectShortName">state[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/address" type="array">
+      <obj_property name="ElementShortName">address[6:0]</obj_property>
+      <obj_property name="ObjectShortName">address[6:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/tx_data" type="array">
+      <obj_property name="ElementShortName">tx_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">tx_data[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/rx_data" type="array">
+      <obj_property name="ElementShortName">rx_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">rx_data[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/ack" type="logic">
+      <obj_property name="ElementShortName">ack</obj_property>
+      <obj_property name="ObjectShortName">ack</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/nack" type="logic">
+      <obj_property name="ElementShortName">nack</obj_property>
+      <obj_property name="ObjectShortName">nack</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/scl_mon_d" type="logic">
+      <obj_property name="ElementShortName">scl_mon_d</obj_property>
+      <obj_property name="ObjectShortName">scl_mon_d</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/sda_mon_d" type="logic">
+      <obj_property name="ElementShortName">sda_mon_d</obj_property>
+      <obj_property name="ObjectShortName">sda_mon_d</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/start" type="logic">
+      <obj_property name="ElementShortName">start</obj_property>
+      <obj_property name="ObjectShortName">start</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/stop" type="logic">
+      <obj_property name="ElementShortName">stop</obj_property>
+      <obj_property name="ObjectShortName">stop</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/start_event_cnt" type="array">
+      <obj_property name="ElementShortName">start_event_cnt[31:0]</obj_property>
+      <obj_property name="ObjectShortName">start_event_cnt[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/stop_event_cnt" type="array">
+      <obj_property name="ElementShortName">stop_event_cnt[31:0]</obj_property>
+      <obj_property name="ObjectShortName">stop_event_cnt[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/scl_clk_cnt" type="array">
+      <obj_property name="ElementShortName">scl_clk_cnt[31:0]</obj_property>
+      <obj_property name="ObjectShortName">scl_clk_cnt[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/measured_scl_period_clks" type="array">
+      <obj_property name="ElementShortName">measured_scl_period_clks[31:0]</obj_property>
+      <obj_property name="ObjectShortName">measured_scl_period_clks[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/scl_rise_seen" type="logic">
+      <obj_property name="ElementShortName">scl_rise_seen</obj_property>
+      <obj_property name="ObjectShortName">scl_rise_seen</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/pass_count" type="array">
+      <obj_property name="ElementShortName">pass_count[31:0]</obj_property>
+      <obj_property name="ObjectShortName">pass_count[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/fail_count" type="array">
+      <obj_property name="ElementShortName">fail_count[31:0]</obj_property>
+      <obj_property name="ObjectShortName">fail_count[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/rd_val" type="array">
+      <obj_property name="ElementShortName">rd_val[31:0]</obj_property>
+      <obj_property name="ObjectShortName">rd_val[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/tmo" type="logic">
+      <obj_property name="ElementShortName">tmo</obj_property>
+      <obj_property name="ObjectShortName">tmo</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/rx_b0" type="array">
+      <obj_property name="ElementShortName">rx_b0[31:0]</obj_property>
+      <obj_property name="ObjectShortName">rx_b0[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/rx_b1" type="array">
+      <obj_property name="ElementShortName">rx_b1[31:0]</obj_property>
+      <obj_property name="ObjectShortName">rx_b1[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/rx_b2" type="array">
+      <obj_property name="ElementShortName">rx_b2[31:0]</obj_property>
+      <obj_property name="ObjectShortName">rx_b2[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/rx_b3" type="array">
+      <obj_property name="ElementShortName">rx_b3[31:0]</obj_property>
+      <obj_property name="ObjectShortName">rx_b3[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/rst_status" type="array">
+      <obj_property name="ElementShortName">rst_status[31:0]</obj_property>
+      <obj_property name="ObjectShortName">rst_status[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/prev_rx_cnt" type="array">
+      <obj_property name="ElementShortName">prev_rx_cnt[31:0]</obj_property>
+      <obj_property name="ObjectShortName">prev_rx_cnt[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/CLK_PERIOD_NS" type="array">
+      <obj_property name="ElementShortName">CLK_PERIOD_NS[31:0]</obj_property>
+      <obj_property name="ObjectShortName">CLK_PERIOD_NS[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/REG_CTRL" type="array">
+      <obj_property name="ElementShortName">REG_CTRL[4:0]</obj_property>
+      <obj_property name="ObjectShortName">REG_CTRL[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/REG_STATUS" type="array">
+      <obj_property name="ElementShortName">REG_STATUS[4:0]</obj_property>
+      <obj_property name="ObjectShortName">REG_STATUS[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/REG_SLV_ADDR" type="array">
+      <obj_property name="ElementShortName">REG_SLV_ADDR[4:0]</obj_property>
+      <obj_property name="ObjectShortName">REG_SLV_ADDR[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/REG_TX_DATA" type="array">
+      <obj_property name="ElementShortName">REG_TX_DATA[4:0]</obj_property>
+      <obj_property name="ObjectShortName">REG_TX_DATA[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/REG_RX_DATA" type="array">
+      <obj_property name="ElementShortName">REG_RX_DATA[4:0]</obj_property>
+      <obj_property name="ObjectShortName">REG_RX_DATA[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/REG_CLK_CFG" type="array">
+      <obj_property name="ElementShortName">REG_CLK_CFG[4:0]</obj_property>
+      <obj_property name="ObjectShortName">REG_CLK_CFG[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/CTRL_EN" type="array">
+      <obj_property name="ElementShortName">CTRL_EN[31:0]</obj_property>
+      <obj_property name="ObjectShortName">CTRL_EN[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/CTRL_START_CMD" type="array">
+      <obj_property name="ElementShortName">CTRL_START_CMD[31:0]</obj_property>
+      <obj_property name="ObjectShortName">CTRL_START_CMD[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/CTRL_GEN_START" type="array">
+      <obj_property name="ElementShortName">CTRL_GEN_START[31:0]</obj_property>
+      <obj_property name="ObjectShortName">CTRL_GEN_START[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/CTRL_GEN_STOP" type="array">
+      <obj_property name="ElementShortName">CTRL_GEN_STOP[31:0]</obj_property>
+      <obj_property name="ObjectShortName">CTRL_GEN_STOP[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/CTRL_ACK_NACK_TX" type="array">
+      <obj_property name="ElementShortName">CTRL_ACK_NACK_TX[31:0]</obj_property>
+      <obj_property name="ObjectShortName">CTRL_ACK_NACK_TX[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/CTRL_ADDR_ONLY" type="array">
+      <obj_property name="ElementShortName">CTRL_ADDR_ONLY[31:0]</obj_property>
+      <obj_property name="ObjectShortName">CTRL_ADDR_ONLY[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/CTRL_STOP_ONLY" type="array">
+      <obj_property name="ElementShortName">CTRL_STOP_ONLY[31:0]</obj_property>
+      <obj_property name="ObjectShortName">CTRL_STOP_ONLY[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/STAT_BUSY" type="array">
+      <obj_property name="ElementShortName">STAT_BUSY[31:0]</obj_property>
+      <obj_property name="ObjectShortName">STAT_BUSY[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/STAT_DONE" type="array">
+      <obj_property name="ElementShortName">STAT_DONE[31:0]</obj_property>
+      <obj_property name="ObjectShortName">STAT_DONE[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/STAT_ERROR" type="array">
+      <obj_property name="ElementShortName">STAT_ERROR[31:0]</obj_property>
+      <obj_property name="ObjectShortName">STAT_ERROR[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/STAT_ADDR_NACK" type="array">
+      <obj_property name="ElementShortName">STAT_ADDR_NACK[31:0]</obj_property>
+      <obj_property name="ObjectShortName">STAT_ADDR_NACK[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/STAT_DATA_NACK" type="array">
+      <obj_property name="ElementShortName">STAT_DATA_NACK[31:0]</obj_property>
+      <obj_property name="ObjectShortName">STAT_DATA_NACK[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/STAT_ACK_RX" type="array">
+      <obj_property name="ElementShortName">STAT_ACK_RX[31:0]</obj_property>
+      <obj_property name="ObjectShortName">STAT_ACK_RX[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/STAT_BUS_HOLD" type="array">
+      <obj_property name="ElementShortName">STAT_BUS_HOLD[31:0]</obj_property>
+      <obj_property name="ObjectShortName">STAT_BUS_HOLD[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/CLK_CFG_100KHZ" type="array">
+      <obj_property name="ElementShortName">CLK_CFG_100KHZ[31:0]</obj_property>
+      <obj_property name="ObjectShortName">CLK_CFG_100KHZ[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/CLK_CFG_400KHZ" type="array">
+      <obj_property name="ElementShortName">CLK_CFG_400KHZ[31:0]</obj_property>
+      <obj_property name="ObjectShortName">CLK_CFG_400KHZ[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider69">
+      <obj_property name="label">System &amp; Status</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/rst" type="logic">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/busy" type="logic">
+      <obj_property name="ElementShortName">busy</obj_property>
+      <obj_property name="ObjectShortName">busy</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/done" type="logic">
+      <obj_property name="ElementShortName">done</obj_property>
+      <obj_property name="ObjectShortName">done</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/error" type="logic">
+      <obj_property name="ElementShortName">error</obj_property>
+      <obj_property name="ObjectShortName">error</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider75">
+      <obj_property name="label">I2C Bus (Open-Drain)</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/scl" type="logic">
+      <obj_property name="ElementShortName">scl</obj_property>
+      <obj_property name="ObjectShortName">scl</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/sda" type="logic">
+      <obj_property name="ElementShortName">sda</obj_property>
+      <obj_property name="ObjectShortName">sda</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/start" type="logic">
+      <obj_property name="ElementShortName">start</obj_property>
+      <obj_property name="ObjectShortName">start</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/stop" type="logic">
+      <obj_property name="ElementShortName">stop</obj_property>
+      <obj_property name="ObjectShortName">stop</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider80">
+      <obj_property name="label">Master FSM &amp; Transaction Data</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/state" type="array">
+      <obj_property name="ElementShortName">state[3:0]</obj_property>
+      <obj_property name="ObjectShortName">state[3:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/address" type="array">
+      <obj_property name="ElementShortName">address[6:0]</obj_property>
+      <obj_property name="ObjectShortName">address[6:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/tx_data" type="array">
+      <obj_property name="ElementShortName">tx_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">tx_data[7:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/rx_data" type="array">
+      <obj_property name="ElementShortName">rx_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">rx_data[7:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/ack" type="logic">
+      <obj_property name="ElementShortName">ack</obj_property>
+      <obj_property name="ObjectShortName">ack</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/nack" type="logic">
+      <obj_property name="ElementShortName">nack</obj_property>
+      <obj_property name="ObjectShortName">nack</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider87">
+      <obj_property name="label">APB Host Interface</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/psel" type="logic">
+      <obj_property name="ElementShortName">psel</obj_property>
+      <obj_property name="ObjectShortName">psel</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/penable" type="logic">
+      <obj_property name="ElementShortName">penable</obj_property>
+      <obj_property name="ObjectShortName">penable</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/pwrite" type="logic">
+      <obj_property name="ElementShortName">pwrite</obj_property>
+      <obj_property name="ObjectShortName">pwrite</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/paddr" type="array">
+      <obj_property name="ElementShortName">paddr[4:0]</obj_property>
+      <obj_property name="ObjectShortName">paddr[4:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/pwdata" type="array">
+      <obj_property name="ElementShortName">pwdata[31:0]</obj_property>
+      <obj_property name="ObjectShortName">pwdata[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_i2c_master/prdata" type="array">
+      <obj_property name="ElementShortName">prdata[31:0]</obj_property>
+      <obj_property name="ObjectShortName">prdata[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+</wave_config>

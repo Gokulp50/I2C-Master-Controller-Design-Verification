@@ -1,0 +1,32 @@
+Time resolution is 1 ps
+====================================================================
+  P20_SoC_EL_Code - I2C Master Controller Verification Suite
+====================================================================
+[PASS] Test 01: Reset operation (idle bus, status=0, default CLK_CFG) (time=175000)
+[PASS] Test 02: START condition generation (time=108435000)
+[PASS] Test 03: 7-bit slave address transmission (0x50) (time=108435000)
+[PASS] Test 04: Address ACK response (time=108435000)
+[PASS] Test 11: STOP condition generation and bus release (time=108435000)
+[PASS] Test 05: Address NACK response sets ADDR_NACK & ERROR and issues STOP (time=216695000)
+[PASS] Test 06: Single-byte write (0xA5) (time=415605000)
+  [INFO] Test 12 measured_scl_period_clks = 1005
+[PASS] Test 12: 100 kHz Standard Mode SCL timing (1000 clks = 10000 ns) (time=415605000)
+[PASS] Test 07: Multiple-byte write (4 bytes, single START/STOP) (time=886385000)
+[PASS] Test 08: Single-byte read (0x3C) with Master NACK + STOP (time=1085265000)
+[PASS] Test 09: Multiple-byte read (0xDE, 0xAD, 0xBE, 0xEF) (time=1556015000)
+[PASS] Test 10: Repeated START write-pointer then read (0xCA, 0xFE) (time=2034065000)
+  [INFO] Test 13 measured_scl_period_clks = 255
+[PASS] Test 13: 400 kHz Fast Mode write & SCL timing (250 clks = 2500 ns) (time=2084625000)
+[PASS] Test 14: Slave not responding (ADDR_NACK=1, ERROR=1, bus idle) (time=2112155000)
+  [INFO] Test 15 rst_status=0x00000000 post_status=0x00000002 tmo=0 rx_cnt=1 rx0=0x33 busy=0
+[PASS] Test 15: Reset during active transaction & clean post-reset recovery (time=2346245000)
+[PASS] Test 16: Slave SCL clock stretching & turnaround delay (time=2549005000)
+====================================================================
+  TEST SUMMARY: TOTAL=16  PASSED=16  FAILED=0
+====================================================================
+  OVERALL RESULT: ALL TESTS PASSED
+====================================================================
+====================================================================
+  SVA SUMMARY: START_OBS=13  STOP_OBS=11  ASSERTION_FAILS=0
+====================================================================
+$finish called at time : 2549205 ns : File "C:/Users/gokul/Documents/Codex/2026-11-01/referenced-chatgpt-conversation-this-is-an/outputs/P20_SoC_EL_Code/tb/tb_i2c_master.v" Line 602
