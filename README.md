@@ -96,7 +96,8 @@ P20_SoC_EL_Code/
 ├── docs/
 │   ├── architecture.md
 │   ├── register_map.md
-│   └── block_diagram.png
+│   ├── block_diagram.png
+│   └── implementation_summary.png
 └── README.md
 ```
 
@@ -171,10 +172,28 @@ Observed from `reports/utilization_synth.rpt` and `reports/timing_synth.rpt`:
   - **WPWS:** `+4.500 ns` (`TPWS = 0.000 ns`, `0` failing endpoints)
   - **All user-specified timing constraints are met.**
 
+### 8.1 Implementation Summary (Timing, Power & Resource Utilization)
+
+![Vivado Implementation Summary — Timing, Power, and Utilization](docs/implementation_summary.png)
+
+The consolidated Vivado dashboard above captures the post-implementation timing closure, on-chip power breakdown, and FPGA fabric footprint for the standalone Basys 3 pin-mapped build (`7` external I/O pins):
+
+1. **Design Timing Summary (`100 MHz` System Clock):**
+   - **Setup Timing:** Worst Negative Slack (**WNS**) is **`+5.187 ns`** with **`0.000 ns`** Total Negative Slack (**TNS**) across all **`62`** timing endpoints (`0` failing), confirming over 50% positive setup margin at 100 MHz.
+   - **Hold Timing:** Worst Hold Slack (**WHS**) is **`+0.280 ns`** with **`0.000 ns`** Total Hold Slack (**THS**) across **`62`** endpoints (`0` failing), ensuring race-free register transfers.
+   - **Pulse Width Timing:** Worst Pulse Width Slack (**WPWS**) is **`+4.500 ns`** with **`0.000 ns`** **TPWS** across **`26`** clock endpoints (`0` failing), indicating **all user-specified timing constraints are met**.
+
+2. **On-Chip Power & Thermal Analysis:**
+   - **Total On-Chip Power:** **`0.069 W` (`69 mW`)** under typical process conditions at `25.0 °C` ambient temperature.
+   - **Static vs. Dynamic Split:** **`0.068 W` (`99%`)** is quiescent **Device Static** power for the Artix-7 (`XC7A35T`) fabric, while active switching (**Dynamic**) power is only **`0.001 W` (`1%`)**.
+   - **Dynamic Power Distribution:** Within the `1 mW` dynamic budget, **Clocks** account for **`70%` (`0.001 W`)**, **Logic** for **`12%` (`<0.001 W`)**, **Signals** for **`10%` (`<0.001 W`)**, and **I/O** for **`8%` (`<0.001 W`)**.
+   - **Thermal Headroom:** Junction temperature stabilizes at **`25.3 °C`** (`5.0 °C/W` effective $\theta_{JA}$), leaving a **`59.7 °C` (`11.9 W`)** thermal margin below the maximum junction limit.
+
+3. **Resource Utilization (`XC7A35T-1CPG236C`):**
+   - **Slice LUTs:** **`21 / 20,800`** (**`0.10%`**) — combinational FSM, bit-level control, and clock divider logic.
+   - **Flip-Flops (FF):** **`25 / 41,600`** (**`0.06%`**) — state registers, counters, and 2-FF input synchronizers.
+   - **Bonded I/O Pins (`IO`):** **`7 / 106`** (**`6.60%`**) — corresponding directly to the 7 mapped Basys 3 pins (`clk`, `rst`, `scl`, `sda`, `busy`, `done`, `error`).
+   - **Global Clock Buffers (`BUFG`):** **`1 / 32`** (**`3.13%`**) — single clock domain driven by the 100 MHz system oscillator.
+
 ---
 
-## 9. FPGA Implementation Notes & Known Limitations
-
-1. **SoC Host Bus Integration:** `i2c_master` exposes an internal APB3 host bus (`psel`, `penable`, `pwrite`, `paddr[4:0]`, `pwdata[31:0]`, `prdata[31:0]`, `pready`, `pslverr`). In `constraints/basys3.xdc`, `clk`, `rst`, `scl`, `sda`, `busy`, `done`, and `error` are mapped to verified Basys 3 pins, while the 74 APB signals remain unconstrained for internal SoC integration (documented in `reports/drc_synth.rpt` as `NSTD-1`/`UCIO-1` for standalone IP synthesis). For standalone board-level bitstream generation without an SoC CPU, wrap `i2c_master` with a switch/button/VIO/UART host controller.
-2. **2-FF Synchronizer Period Offset:** The 2-flip-flop synchronizer on `scl_in` adds ~2–5 system clock cycles (`20–50 ns`) per SCL rising-edge release (`1005` cycles vs `1000` nominal at 100 kHz; `255` cycles vs `250` nominal at 400 kHz), resulting in `99.5 kHz` and `392.2 kHz`—safely within the NXP I2C maximum frequency limits (`<= 100 kHz` and `<= 400 kHz`).
-3. **Single-Master Scope:** Multi-master bus arbitration and 10-bit slave addressing are not implemented in this version.
