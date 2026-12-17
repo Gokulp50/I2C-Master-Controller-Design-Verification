@@ -236,5 +236,5 @@ The interactive Vivado functional coverage report is generated under:
 reports/coverage/functionalCoverageReport/
 ```
 
-Open `dashboard.html` in a browser to inspect the interactive report. The HTML report directory should be committed alongside the screenshots if you want visitors to browse the full report from the repository.
+Open `dashboard.html` in a browser to inspect the interactive report. The HTML report directory should be committed alongside the screenshots if you want visitors to browse the full report from the repository 
 
