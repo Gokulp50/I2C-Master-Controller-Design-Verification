@@ -197,3 +197,44 @@ The consolidated Vivado dashboard above captures the post-implementation timing 
 
 ---
 
+
+---
+
+## 9. Functional Coverage Results
+
+Functional coverage was collected using the Vivado Simulator coverage flow. The screenshots below show the FSM-state coverage, FSM transition coverage, transaction-level coverage, and overall coverage summary.
+
+### 9.1 Overall Coverage Summary
+
+![Overall functional coverage summary](reports/coverage/overall_coverage.png)
+
+The generated coverage report shows an overall group score of **96.6468%**.
+
+### 9.2 FSM State Coverage
+
+![I2C controller FSM state coverage](reports/coverage/cg_fsm_coverage.png)
+
+The `cg_fsm` covergroup achieved **100%** coverage across its 10 state bins.
+
+### 9.3 FSM Transition Coverage
+
+![I2C controller FSM transition coverage](reports/coverage/cg_fsm_trans_coverage.png)
+
+The `cg_fsm_trans` covergroup achieved **100%** coverage across all 18 defined transition bins.
+
+### 9.4 Transaction Coverage
+
+![I2C transaction functional coverage](reports/coverage/cg_txn_coverage.png)
+
+The `cg_txn` covergroup achieved **89.9405%** coverage. The report shows **93.5185%** average variable coverage and **80%** cross coverage.
+
+### 9.5 Coverage Report Files
+
+The interactive Vivado functional coverage report is generated under:
+
+```text
+reports/coverage/functionalCoverageReport/
+```
+
+Open `dashboard.html` in a browser to inspect the interactive report. The HTML report directory should be committed alongside the screenshots if you want visitors to browse the full report from the repository.
+
